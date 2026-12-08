@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kwayri stickers — one script tag</title>
+  <style>
+    body { margin: 0; padding: 24px 16px; font-family: system-ui, sans-serif; background: #f4f5f8; }
+    main { max-width: 420px; margin: 0 auto; display: grid; gap: 16px; }
+    kwayri-picker { box-shadow: 0 8px 32px rgb(0 0 0 / 8%); border-radius: 16px; }
+    #sent { display: flex; flex-wrap: wrap; gap: 8px; min-height: 80px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div id="sent">
+      <kwayri-sticker sticker="bongkkori-01-02" animate="best" size="80"></kwayri-sticker>
+    </div>
+    <kwayri-picker theme="auto"></kwayri-picker>
+  </main>
+
+  <script src="https://platform.kwayri.ai/sdk/0.2.1/kwayri.js"></script>
+  <script>
+    document.querySelector('kwayri-picker').addEventListener('kwayri-select', (event) => {
+      const sticker = document.createElement('kwayri-sticker');
+      sticker.setAttribute('sticker', event.detail.id);
+      sticker.setAttribute('size', '80');
+      document.querySelector('#sent').append(sticker);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "kwayri-example-node",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node search.mjs" },
+  "dependencies": { "@kwayri/stickers": "^0.2.1" }
+}

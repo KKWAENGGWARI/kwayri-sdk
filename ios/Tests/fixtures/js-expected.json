@@ -1,0 +1,1205 @@
+{
+ "origin": "https://stickers.test",
+ "site": "https://stickers.kwayri.ai",
+ "assets": {
+  "A|aengkol-01-01|en": {
+   "id": "aengkol-01-01",
+   "kind": "sticker",
+   "collection": {
+    "id": "aengkol-01",
+    "name": "Drama Queen Peacock"
+   },
+   "title": "Woohoo!",
+   "keywords": [
+    "yay",
+    "so excited",
+    "excited",
+    "yahoo",
+    "woohoo",
+    "yess",
+    "let's go",
+    "yesss"
+   ],
+   "usage": null,
+   "lang": "en",
+   "animated": false,
+   "motionAvailable": false,
+   "files": [
+    {
+     "format": "webp",
+     "w": 360,
+     "h": 360,
+     "bytes": 23900,
+     "url": "https://stickers.test/media/aengkol-01/kwayri-aengkol-01-01.75bd58b0.webp",
+     "preset": "original"
+    },
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": 6394,
+     "url": "https://stickers.test/media/aengkol-01/kwayri-aengkol-01-01.s.75e3d96f.webp",
+     "preset": "thumb"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 6151,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p128.7fa7ecee.png",
+     "preset": "discord"
+    },
+    {
+     "format": "png",
+     "w": 512,
+     "h": 512,
+     "bytes": 52171,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p512.5741967b.png",
+     "preset": "discord"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 29710,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p512.f49e942d.webp",
+     "preset": "telegram"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 29710,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p512.f49e942d.webp",
+     "preset": "whatsapp"
+    },
+    {
+     "format": "png",
+     "w": 96,
+     "h": 96,
+     "bytes": 4173,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p96.ba60f991.png",
+     "preset": "whatsapp-tray"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 6151,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p128.7fa7ecee.png",
+     "preset": "slack"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-11-03T07:02:37.871Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/aengkol-01-01",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/aengkol-01-01",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Faengkol-01-01"
+   },
+   "variant": null
+  },
+  "A|bongkkori-01-02|ja": {
+   "id": "bongkkori-01-02",
+   "kind": "sticker",
+   "collection": {
+    "id": "bongkkori-01",
+    "name": "泣き虫子ギツネのなぐさめカップル"
+   },
+   "title": "ぎゅーして！",
+   "keywords": [
+    "ぎゅーして",
+    "ハグ",
+    "ぎゅー",
+    "ぎゅってして",
+    "おいで",
+    "えーん",
+    "泣",
+    "うわーん"
+   ],
+   "usage": null,
+   "lang": "ja",
+   "animated": false,
+   "motionAvailable": true,
+   "files": [
+    {
+     "format": "webp",
+     "w": 360,
+     "h": 360,
+     "bytes": 8034,
+     "url": "https://stickers.test/media/bongkkori-01/kwayri-bongkkori-01-02.148c5ce6.webp",
+     "preset": "original"
+    },
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": 4704,
+     "url": "https://stickers.test/media/bongkkori-01/kwayri-bongkkori-01-02.s.c9767354.webp",
+     "preset": "thumb"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 3326,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p128.33105bda.png",
+     "preset": "discord"
+    },
+    {
+     "format": "png",
+     "w": 512,
+     "h": 512,
+     "bytes": 22284,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p512.03f76bde.png",
+     "preset": "discord"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 19738,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p512.a4a0f4eb.webp",
+     "preset": "telegram"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 19738,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p512.a4a0f4eb.webp",
+     "preset": "whatsapp"
+    },
+    {
+     "format": "png",
+     "w": 96,
+     "h": 96,
+     "bytes": 2456,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p96.8d4418d3.png",
+     "preset": "whatsapp-tray"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 3326,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p128.33105bda.png",
+     "preset": "slack"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-11-01T19:49:11.270Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/bongkkori-01-02",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/bongkkori-01-02",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Fbongkkori-01-02"
+   },
+   "variant": null
+  },
+  "A|jureunat-01-06|ko": {
+   "id": "jureunat-01-06",
+   "kind": "sticker",
+   "collection": {
+    "id": "jureunat-01",
+    "name": "품 넓은 낯가림쟁이"
+   },
+   "title": "배고파",
+   "keywords": [
+    "배고파",
+    "배고프",
+    "배고픔",
+    "밥",
+    "밥먹자",
+    "밥 먹자",
+    "밥줘",
+    "밥 줘",
+    "배고팡",
+    "허기",
+    "꼬르륵",
+    "뭐먹지"
+   ],
+   "usage": "밥 먹을 때가 되어 같이 먹자고 할 때",
+   "lang": "ko",
+   "animated": false,
+   "motionAvailable": false,
+   "files": [
+    {
+     "format": "webp",
+     "w": 360,
+     "h": 360,
+     "bytes": 20582,
+     "url": "https://stickers.test/media/jureunat-01/kwayri-jureunat-01-06.5ee58678.webp",
+     "preset": "original"
+    },
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": 5480,
+     "url": "https://stickers.test/media/jureunat-01/kwayri-jureunat-01-06.s.1bb51c39.webp",
+     "preset": "thumb"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 6119,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p128.a770c169.png",
+     "preset": "discord"
+    },
+    {
+     "format": "png",
+     "w": 512,
+     "h": 512,
+     "bytes": 53181,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p512.8e9abdc1.png",
+     "preset": "discord"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 24900,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p512.9621e40d.webp",
+     "preset": "telegram"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 24900,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p512.9621e40d.webp",
+     "preset": "whatsapp"
+    },
+    {
+     "format": "png",
+     "w": 96,
+     "h": 96,
+     "bytes": 4284,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p96.ce130e3e.png",
+     "preset": "whatsapp-tray"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 6119,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p128.a770c169.png",
+     "preset": "slack"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-12-01T02:35:12.811Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/jureunat-01-06",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/jureunat-01-06",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Fjureunat-01-06"
+   },
+   "variant": null
+  },
+  "A|aengkol-01-05|th": {
+   "id": "aengkol-01-05",
+   "kind": "sticker",
+   "collection": {
+    "id": "aengkol-01",
+    "name": "นกยูงสายขอซีน"
+   },
+   "title": "สุดยอด!",
+   "keywords": [
+    "เจ๋ง",
+    "สุดยอด",
+    "ดี",
+    "เยี่ยม",
+    "ไลค์",
+    "ยกนิ้ว",
+    "เก่งมาก",
+    "เท่"
+   ],
+   "usage": null,
+   "lang": "th",
+   "animated": false,
+   "motionAvailable": false,
+   "files": [
+    {
+     "format": "webp",
+     "w": 360,
+     "h": 360,
+     "bytes": 20852,
+     "url": "https://stickers.test/media/aengkol-01/kwayri-aengkol-01-05.fb314fa5.webp",
+     "preset": "original"
+    },
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": 5318,
+     "url": "https://stickers.test/media/aengkol-01/kwayri-aengkol-01-05.s.c45b47e5.webp",
+     "preset": "thumb"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 5443,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p128.72a8ef3f.png",
+     "preset": "discord"
+    },
+    {
+     "format": "png",
+     "w": 512,
+     "h": 512,
+     "bytes": 46478,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p512.5d5b4a75.png",
+     "preset": "discord"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 23996,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p512.764a7365.webp",
+     "preset": "telegram"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 23996,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p512.764a7365.webp",
+     "preset": "whatsapp"
+    },
+    {
+     "format": "png",
+     "w": 96,
+     "h": 96,
+     "bytes": 3679,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p96.c8cf6993.png",
+     "preset": "whatsapp-tray"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 5443,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p128.72a8ef3f.png",
+     "preset": "slack"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-11-03T07:02:37.871Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/aengkol-01-05",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/aengkol-01-05",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Faengkol-01-05"
+   },
+   "variant": null
+  },
+  "B|bongkkori-01-02|en": {
+   "id": "bongkkori-01-02",
+   "kind": "sticker",
+   "collection": {
+    "id": "bongkkori-01",
+    "name": "Crybaby Fox Couple: There, There"
+   },
+   "title": "Hug me!",
+   "keywords": [
+    "hug me",
+    "hug",
+    "hugs",
+    "hold me",
+    "come here",
+    "crying",
+    "sob",
+    "waah"
+   ],
+   "usage": null,
+   "lang": "en",
+   "animated": false,
+   "motionAvailable": true,
+   "files": [
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": null,
+     "url": "https://stickers.test/media/bongkkori-01/kwayri-bongkkori-01-02.s.c9767354.webp",
+     "preset": "thumb"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-11-01T19:49:11.270Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/bongkkori-01-02",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/bongkkori-01-02",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Fbongkkori-01-02"
+   },
+   "variant": null
+  },
+  "B|jureunat-01-01|ko": {
+   "id": "jureunat-01-01",
+   "kind": "sticker",
+   "collection": {
+    "id": "jureunat-01",
+    "name": "품 넓은 낯가림쟁이"
+   },
+   "title": "사랑해",
+   "keywords": [
+    "사랑해",
+    "사랑",
+    "좋아해",
+    "좋아",
+    "쪽",
+    "뽀뽀",
+    "뽀갈",
+    "쭈압",
+    "알라뷰",
+    "러브유",
+    "love",
+    "보고싶어"
+   ],
+   "usage": null,
+   "lang": "ko",
+   "animated": false,
+   "motionAvailable": false,
+   "files": [
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": null,
+     "url": "https://stickers.test/media/jureunat-01/kwayri-jureunat-01-01.s.b330205d.webp",
+     "preset": "thumb"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-12-01T02:35:12.811Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/jureunat-01-01",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/jureunat-01-01",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Fjureunat-01-01"
+   },
+   "variant": null
+  },
+  "D|aengkol-01-01|ja": {
+   "id": "aengkol-01-01",
+   "kind": "sticker",
+   "collection": {
+    "id": "aengkol-01",
+    "name": "aengkol-01"
+   },
+   "title": "やったー！",
+   "keywords": [],
+   "usage": null,
+   "lang": "ja",
+   "animated": false,
+   "motionAvailable": false,
+   "files": [
+    {
+     "format": "webp",
+     "w": 360,
+     "h": 360,
+     "bytes": 23900,
+     "url": "https://stickers.test/media/aengkol-01/kwayri-aengkol-01-01.75bd58b0.webp",
+     "preset": "original"
+    },
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": 6394,
+     "url": "https://stickers.test/media/aengkol-01/kwayri-aengkol-01-01.s.75e3d96f.webp",
+     "preset": "thumb"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 6151,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p128.7fa7ecee.png",
+     "preset": "discord"
+    },
+    {
+     "format": "png",
+     "w": 512,
+     "h": 512,
+     "bytes": 52171,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p512.5741967b.png",
+     "preset": "discord"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 29710,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p512.f49e942d.webp",
+     "preset": "telegram"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 29710,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p512.f49e942d.webp",
+     "preset": "whatsapp"
+    },
+    {
+     "format": "png",
+     "w": 96,
+     "h": 96,
+     "bytes": 4173,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p96.ba60f991.png",
+     "preset": "whatsapp-tray"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 6151,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-01.p128.7fa7ecee.png",
+     "preset": "slack"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-11-03T07:02:37.871Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/aengkol-01-01",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/aengkol-01-01",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Faengkol-01-01"
+   },
+   "variant": null
+  },
+  "D|bongkkori-01-02|pt-BR": {
+   "id": "bongkkori-01-02",
+   "kind": "sticker",
+   "collection": {
+    "id": "bongkkori-01",
+    "name": "bongkkori-01"
+   },
+   "title": "Me abraça!",
+   "keywords": [],
+   "usage": null,
+   "lang": "pt-BR",
+   "animated": false,
+   "motionAvailable": true,
+   "files": [
+    {
+     "format": "webp",
+     "w": 360,
+     "h": 360,
+     "bytes": 8034,
+     "url": "https://stickers.test/media/bongkkori-01/kwayri-bongkkori-01-02.148c5ce6.webp",
+     "preset": "original"
+    },
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": 4704,
+     "url": "https://stickers.test/media/bongkkori-01/kwayri-bongkkori-01-02.s.c9767354.webp",
+     "preset": "thumb"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 3326,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p128.33105bda.png",
+     "preset": "discord"
+    },
+    {
+     "format": "png",
+     "w": 512,
+     "h": 512,
+     "bytes": 22284,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p512.03f76bde.png",
+     "preset": "discord"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 19738,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p512.a4a0f4eb.webp",
+     "preset": "telegram"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 19738,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p512.a4a0f4eb.webp",
+     "preset": "whatsapp"
+    },
+    {
+     "format": "png",
+     "w": 96,
+     "h": 96,
+     "bytes": 2456,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p96.8d4418d3.png",
+     "preset": "whatsapp-tray"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 3326,
+     "url": "https://stickers.test/media/bongkkori-01/presets/kwayri-bongkkori-01-02.p128.33105bda.png",
+     "preset": "slack"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-11-01T19:49:11.270Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/bongkkori-01-02",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/bongkkori-01-02",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Fbongkkori-01-02"
+   },
+   "variant": null
+  },
+  "D|jureunat-01-06|ko": {
+   "id": "jureunat-01-06",
+   "kind": "sticker",
+   "collection": {
+    "id": "jureunat-01",
+    "name": "jureunat-01"
+   },
+   "title": "배고파",
+   "keywords": [],
+   "usage": "밥 먹을 때가 되어 같이 먹자고 할 때",
+   "lang": "ko",
+   "animated": false,
+   "motionAvailable": false,
+   "files": [
+    {
+     "format": "webp",
+     "w": 360,
+     "h": 360,
+     "bytes": 20582,
+     "url": "https://stickers.test/media/jureunat-01/kwayri-jureunat-01-06.5ee58678.webp",
+     "preset": "original"
+    },
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": 5480,
+     "url": "https://stickers.test/media/jureunat-01/kwayri-jureunat-01-06.s.1bb51c39.webp",
+     "preset": "thumb"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 6119,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p128.a770c169.png",
+     "preset": "discord"
+    },
+    {
+     "format": "png",
+     "w": 512,
+     "h": 512,
+     "bytes": 53181,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p512.8e9abdc1.png",
+     "preset": "discord"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 24900,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p512.9621e40d.webp",
+     "preset": "telegram"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 24900,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p512.9621e40d.webp",
+     "preset": "whatsapp"
+    },
+    {
+     "format": "png",
+     "w": 96,
+     "h": 96,
+     "bytes": 4284,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p96.ce130e3e.png",
+     "preset": "whatsapp-tray"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 6119,
+     "url": "https://stickers.test/media/jureunat-01/presets/kwayri-jureunat-01-06.p128.a770c169.png",
+     "preset": "slack"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-12-01T02:35:12.811Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/jureunat-01-06",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/jureunat-01-06",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Fjureunat-01-06"
+   },
+   "variant": null
+  },
+  "D|aengkol-01-05|ar": {
+   "id": "aengkol-01-05",
+   "kind": "sticker",
+   "collection": {
+    "id": "aengkol-01",
+    "name": "aengkol-01"
+   },
+   "title": "Top tier!",
+   "keywords": [],
+   "usage": null,
+   "lang": "en",
+   "animated": false,
+   "motionAvailable": false,
+   "files": [
+    {
+     "format": "webp",
+     "w": 360,
+     "h": 360,
+     "bytes": 20852,
+     "url": "https://stickers.test/media/aengkol-01/kwayri-aengkol-01-05.fb314fa5.webp",
+     "preset": "original"
+    },
+    {
+     "format": "webp",
+     "w": 180,
+     "h": 180,
+     "bytes": 5318,
+     "url": "https://stickers.test/media/aengkol-01/kwayri-aengkol-01-05.s.c45b47e5.webp",
+     "preset": "thumb"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 5443,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p128.72a8ef3f.png",
+     "preset": "discord"
+    },
+    {
+     "format": "png",
+     "w": 512,
+     "h": 512,
+     "bytes": 46478,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p512.5d5b4a75.png",
+     "preset": "discord"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 23996,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p512.764a7365.webp",
+     "preset": "telegram"
+    },
+    {
+     "format": "webp",
+     "w": 512,
+     "h": 512,
+     "bytes": 23996,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p512.764a7365.webp",
+     "preset": "whatsapp"
+    },
+    {
+     "format": "png",
+     "w": 96,
+     "h": 96,
+     "bytes": 3679,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p96.c8cf6993.png",
+     "preset": "whatsapp-tray"
+    },
+    {
+     "format": "png",
+     "w": 128,
+     "h": 128,
+     "bytes": 5443,
+     "url": "https://stickers.test/media/aengkol-01/presets/kwayri-aengkol-01-05.p128.72a8ef3f.png",
+     "preset": "slack"
+    }
+   ],
+   "attribution": {
+    "text": "AI sticker by Kwayri",
+    "url": "https://kwayri.ai",
+    "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+   },
+   "license": {
+    "code": "kwayri-stickers",
+    "url": "https://stickers.kwayri.ai/license"
+   },
+   "credentials": {
+    "c2pa": true,
+    "firstPublished": "2026-11-03T07:02:37.871Z"
+   },
+   "links": {
+    "page": "https://stickers.kwayri.ai/s/aengkol-01-05",
+    "embed": "https://stickers.kwayri.ai/embed/stickers/aengkol-01-05",
+    "oembed": "https://stickers.kwayri.ai/oembed?url=https%3A%2F%2Fstickers.kwayri.ai%2Fs%2Faengkol-01-05"
+   },
+   "variant": null
+  }
+ },
+ "emotions": {
+  "en": [
+   {
+    "id": "고마워",
+    "label": "thanks",
+    "ids": [
+     "bongkkori-01-03",
+     "jureunat-01-07"
+    ]
+   },
+   {
+    "id": "축하해",
+    "label": "congrats",
+    "ids": [
+     "jureunat-01-24"
+    ]
+   },
+   {
+    "id": "미안해",
+    "label": "sorry",
+    "ids": [
+     "jureunat-01-09",
+     "bongkkori-01-15"
+    ]
+   },
+   {
+    "id": "최고야",
+    "label": "you're the best",
+    "ids": [
+     "bongkkori-01-23",
+     "bongkkori-01-16",
+     "aengkol-01-05"
+    ]
+   },
+   {
+    "id": "힘내",
+    "label": "fighting",
+    "ids": []
+   },
+   {
+    "id": "좋아",
+    "label": "happy",
+    "ids": [
+     "bongkkori-01-24",
+     "aengkol-01-07",
+     "jureunat-01-01",
+     "jureunat-01-24"
+    ]
+   },
+   {
+    "id": "배고파",
+    "label": "hungry",
+    "ids": [
+     "jureunat-01-06"
+    ]
+   },
+   {
+    "id": "졸려",
+    "label": "good night",
+    "ids": [
+     "jureunat-01-17"
+    ]
+   },
+   {
+    "id": "보고 싶어",
+    "label": "miss you",
+    "ids": []
+   },
+   {
+    "id": "잘 자",
+    "label": "night",
+    "ids": [
+     "jureunat-01-17"
+    ]
+   }
+  ],
+  "ko": [
+   {
+    "id": "고마워",
+    "label": "고마워",
+    "ids": []
+   },
+   {
+    "id": "축하해",
+    "label": "축하해",
+    "ids": [
+     "jureunat-01-24"
+    ]
+   },
+   {
+    "id": "미안해",
+    "label": "미안해",
+    "ids": [
+     "jureunat-01-09"
+    ]
+   },
+   {
+    "id": "최고야",
+    "label": "최고야",
+    "ids": [
+     "aengkol-01-05",
+     "bongkkori-01-23"
+    ]
+   },
+   {
+    "id": "힘내",
+    "label": "힘내",
+    "ids": [
+     "bongkkori-01-03"
+    ]
+   },
+   {
+    "id": "좋아",
+    "label": "좋아",
+    "ids": [
+     "bongkkori-01-24",
+     "aengkol-01-07",
+     "jureunat-01-01",
+     "bongkkori-01-20",
+     "bongkkori-01-22",
+     "jureunat-01-03",
+     "bongkkori-01-18",
+     "bongkkori-01-23"
+    ]
+   },
+   {
+    "id": "배고파",
+    "label": "배고파",
+    "ids": [
+     "jureunat-01-06"
+    ]
+   },
+   {
+    "id": "졸려",
+    "label": "졸려",
+    "ids": [
+     "jureunat-01-17",
+     "aengkol-01-22"
+    ]
+   },
+   {
+    "id": "보고 싶어",
+    "label": "보고 싶어",
+    "ids": [
+     "jureunat-01-01"
+    ]
+   },
+   {
+    "id": "잘 자",
+    "label": "잘 자",
+    "ids": [
+     "jureunat-01-17",
+     "bongkkori-01-16",
+     "aengkol-01-09"
+    ]
+   }
+  ],
+  "ja": [
+   {
+    "id": "고마워",
+    "label": "ありがとう",
+    "ids": []
+   },
+   {
+    "id": "축하해",
+    "label": "おめでとう",
+    "ids": [
+     "jureunat-01-24"
+    ]
+   },
+   {
+    "id": "미안해",
+    "label": "ごめん",
+    "ids": [
+     "jureunat-01-09"
+    ]
+   },
+   {
+    "id": "최고야",
+    "label": "最高",
+    "ids": [
+     "aengkol-01-05",
+     "bongkkori-01-23",
+     "aengkol-01-07",
+     "jureunat-01-10",
+     "bongkkori-01-24",
+     "bongkkori-01-16"
+    ]
+   },
+   {
+    "id": "힘내",
+    "label": "ファイト",
+    "ids": []
+   },
+   {
+    "id": "좋아",
+    "label": "大好き",
+    "ids": [
+     "jureunat-01-01",
+     "bongkkori-01-22",
+     "aengkol-01-18",
+     "bongkkori-01-19"
+    ]
+   },
+   {
+    "id": "배고파",
+    "label": "お腹すいた",
+    "ids": [
+     "jureunat-01-06"
+    ]
+   },
+   {
+    "id": "졸려",
+    "label": "おやすみ",
+    "ids": [
+     "jureunat-01-17"
+    ]
+   },
+   {
+    "id": "보고 싶어",
+    "label": "会いたい",
+    "ids": []
+   },
+   {
+    "id": "잘 자",
+    "label": "おやすみなさい",
+    "ids": [
+     "jureunat-01-17"
+    ]
+   }
+  ]
+ },
+ "variantAttributions": {
+  "none": {
+   "text": "AI sticker by Kwayri",
+   "url": "https://kwayri.ai",
+   "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+  },
+  "officialKwayri": {
+   "text": "AI sticker by Kwayri",
+   "url": "https://kwayri.ai",
+   "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+  },
+  "officialFlag": {
+   "text": "AI sticker by Kwayri",
+   "url": "https://kwayri.ai",
+   "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a>"
+  },
+  "contributorHandle": {
+   "text": "AI sticker by Kwayri · Animation by @alice",
+   "url": "https://kwayri.ai",
+   "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a> · <a href=\"https://stickers.kwayri.ai/@alice\">Animation by @alice</a>"
+  },
+  "contributorAnonymous": {
+   "text": "AI sticker by Kwayri · Animation by a Kwayri animator",
+   "url": "https://kwayri.ai",
+   "html": "<a href=\"https://kwayri.ai\">AI sticker by Kwayri</a> · <a href=\"https://stickers.kwayri.ai\">Animation by a Kwayri animator</a>"
+  }
+ }
+}

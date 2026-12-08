@@ -1,0 +1,4 @@
+{
+  "about": "배달 판 → 뿌리 주소(판마다 고정, DELIVERY.md 6절). 판 2의 뿌리는 영원히 data/version.json — 다음 비호환 판은 새 주소를 여기 더한다. JS·Android·iOS 시험과 stickers build-delivery·aws-management stickers.deploy가 같은 표를 본다.",
+  "roots": { "2": "data/version.json" }
+}

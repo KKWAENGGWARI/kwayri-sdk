@@ -1,0 +1,283 @@
+[
+ {
+  "lang": "ko",
+  "q": "고마워",
+  "ids": []
+ },
+ {
+  "lang": "ko",
+  "q": "고마워!",
+  "ids": []
+ },
+ {
+  "lang": "ko",
+  "q": "사랑",
+  "ids": [
+   "jureunat-01-01",
+   "aengkol-01-18",
+   "bongkkori-01-22",
+   "bongkkori-01-21",
+   "bongkkori-01-19"
+  ]
+ },
+ {
+  "lang": "ko",
+  "q": "화나",
+  "ids": [
+   "jureunat-01-23",
+   "aengkol-01-02",
+   "bongkkori-01-08"
+  ]
+ },
+ {
+  "lang": "ko",
+  "q": "안아",
+  "ids": [
+   "bongkkori-01-02"
+  ]
+ },
+ {
+  "lang": "ko",
+  "q": "좋",
+  "ids": [
+   "jureunat-01-13",
+   "bongkkori-01-24",
+   "aengkol-01-07",
+   "jureunat-01-01",
+   "bongkkori-01-20",
+   "bongkkori-01-22",
+   "jureunat-01-03",
+   "bongkkori-01-18",
+   "bongkkori-01-23"
+  ]
+ },
+ {
+  "lang": "ko",
+  "q": "yes",
+  "ids": [
+   "aengkol-01-01"
+  ]
+ },
+ {
+  "lang": "ko",
+  "q": "버섯",
+  "ids": []
+ },
+ {
+  "lang": "ko",
+  "q": "  졸려 ",
+  "ids": [
+   "jureunat-01-17",
+   "aengkol-01-22"
+  ]
+ },
+ {
+  "lang": "ko",
+  "q": "ｙｅｓ",
+  "ids": [
+   "aengkol-01-01"
+  ]
+ },
+ {
+  "lang": "en",
+  "q": "love",
+  "ids": [
+   "jureunat-01-01",
+   "bongkkori-01-21",
+   "aengkol-01-18",
+   "bongkkori-01-22",
+   "aengkol-01-07",
+   "bongkkori-01-24",
+   "bongkkori-01-19"
+  ]
+ },
+ {
+  "lang": "en",
+  "q": "hi",
+  "ids": [
+   "jureunat-01-02",
+   "jureunat-01-13",
+   "aengkol-01-04",
+   "aengkol-01-10",
+   "bongkkori-01-03",
+   "bongkkori-01-04",
+   "aengkol-01-08",
+   "bongkkori-01-08"
+  ]
+ },
+ {
+  "lang": "en",
+  "q": "thank",
+  "ids": [
+   "bongkkori-01-03",
+   "jureunat-01-07"
+  ]
+ },
+ {
+  "lang": "en",
+  "q": "thank you!",
+  "ids": [
+   "bongkkori-01-03"
+  ]
+ },
+ {
+  "lang": "en",
+  "q": "sad",
+  "ids": [
+   "jureunat-01-08",
+   "jureunat-01-03",
+   "bongkkori-01-01",
+   "aengkol-01-16",
+   "jureunat-01-16",
+   "aengkol-01-13",
+   "jureunat-01-05"
+  ]
+ },
+ {
+  "lang": "en",
+  "q": "Hug",
+  "ids": [
+   "bongkkori-01-02",
+   "bongkkori-01-01",
+   "jureunat-01-01",
+   "jureunat-01-02",
+   "jureunat-01-03",
+   "jureunat-01-04",
+   "jureunat-01-05",
+   "jureunat-01-06",
+   "jureunat-01-07",
+   "jureunat-01-08",
+   "jureunat-01-09",
+   "jureunat-01-10",
+   "jureunat-01-11",
+   "jureunat-01-12",
+   "jureunat-01-13",
+   "jureunat-01-14",
+   "jureunat-01-15",
+   "jureunat-01-16",
+   "jureunat-01-17",
+   "jureunat-01-18",
+   "jureunat-01-19",
+   "jureunat-01-20",
+   "jureunat-01-21",
+   "jureunat-01-22",
+   "jureunat-01-23",
+   "jureunat-01-24"
+  ]
+ },
+ {
+  "lang": "en",
+  "q": "사랑",
+  "ids": []
+ },
+ {
+  "lang": "en",
+  "q": "peacock",
+  "ids": [
+   "aengkol-01-01",
+   "aengkol-01-02",
+   "aengkol-01-03",
+   "aengkol-01-04",
+   "aengkol-01-05",
+   "aengkol-01-06",
+   "aengkol-01-07",
+   "aengkol-01-08",
+   "aengkol-01-09",
+   "aengkol-01-10",
+   "aengkol-01-11",
+   "aengkol-01-12",
+   "aengkol-01-13",
+   "aengkol-01-14",
+   "aengkol-01-15",
+   "aengkol-01-16",
+   "aengkol-01-17",
+   "aengkol-01-18",
+   "aengkol-01-19",
+   "aengkol-01-20",
+   "aengkol-01-21",
+   "aengkol-01-22",
+   "aengkol-01-23",
+   "aengkol-01-24"
+  ]
+ },
+ {
+  "lang": "en",
+  "q": "congrats!",
+  "ids": [
+   "jureunat-01-24"
+  ]
+ },
+ {
+  "lang": "ja",
+  "q": "ありがとう",
+  "ids": []
+ },
+ {
+  "lang": "ja",
+  "q": "ありがとう！",
+  "ids": []
+ },
+ {
+  "lang": "ja",
+  "q": "すき",
+  "ids": [
+   "jureunat-01-01",
+   "aengkol-01-07",
+   "aengkol-01-18",
+   "bongkkori-01-22",
+   "bongkkori-01-24"
+  ]
+ },
+ {
+  "lang": "ja",
+  "q": "好き",
+  "ids": [
+   "bongkkori-01-24",
+   "aengkol-01-07",
+   "jureunat-01-01",
+   "bongkkori-01-22",
+   "aengkol-01-18",
+   "bongkkori-01-19"
+  ]
+ },
+ {
+  "lang": "ja",
+  "q": "おやすみ",
+  "ids": [
+   "jureunat-01-17"
+  ]
+ },
+ {
+  "lang": "ja",
+  "q": "사랑",
+  "ids": []
+ },
+ {
+  "lang": "de",
+  "q": "danke",
+  "ids": []
+ },
+ {
+  "lang": "de",
+  "q": "danke!",
+  "ids": []
+ },
+ {
+  "lang": "de",
+  "q": "liebe",
+  "ids": [
+   "jureunat-01-01",
+   "bongkkori-01-21",
+   "aengkol-01-18",
+   "bongkkori-01-22",
+   "bongkkori-01-19"
+  ]
+ },
+ {
+  "lang": "th",
+  "q": "ขอบคุณ",
+  "ids": [
+   "bongkkori-01-03"
+  ]
+ }
+]

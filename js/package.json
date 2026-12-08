@@ -1,0 +1,109 @@
+{
+  "name": "@kwayri/stickers",
+  "version": "0.3.0",
+  "description": "Kwayri stickers for the web, React, React Native and Node: draw a sticker from its id, open a picker, search in any of 12 languages. Cached on the device, no key needed.",
+  "type": "module",
+  "main": "./dist/web.cjs",
+  "module": "./dist/web.js",
+  "react-native": "./dist/native.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "react-native": "./dist/native.js",
+      "node": {
+        "import": "./dist/node.js",
+        "require": "./dist/node.cjs"
+      },
+      "import": "./dist/web.js",
+      "require": "./dist/web.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "react-native": "./dist/react-native.js",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    },
+    "./react-native": {
+      "types": "./dist/react-native.d.ts",
+      "default": "./dist/react-native.js"
+    },
+    "./element": {
+      "types": "./dist/element.d.ts",
+      "default": "./dist/element.js"
+    },
+    "./kwayri.js": "./dist/kwayri.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "./dist/element.js",
+    "./dist/kwayri.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node test/browser/run.mjs",
+    "size": "node scripts/size.mjs",
+    "types": "tsc -p test/types",
+    "check": "npm run build && npm test && npm run types && npm run size"
+  },
+  "peerDependencies": {
+    "@react-native-async-storage/async-storage": ">=1.17.0",
+    "react": ">=18",
+    "react-native": ">=0.72"
+  },
+  "peerDependenciesMeta": {
+    "@react-native-async-storage/async-storage": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-native": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "esbuild": "0.28.1",
+    "fake-indexeddb": "6.2.9",
+    "jsdom": "31.0.1",
+    "playwright": "1.63.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-test-renderer": "19.2.8",
+    "typescript": "5.9.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KKWAENGGWARI/kwayri-sdk.git",
+    "directory": "js"
+  },
+  "homepage": "https://platform.kwayri.ai/",
+  "bugs": {
+    "url": "https://github.com/KKWAENGGWARI/kwayri-sdk/issues"
+  },
+  "keywords": [
+    "stickers",
+    "sticker-picker",
+    "emoji",
+    "chat",
+    "react",
+    "react-native",
+    "web-components",
+    "kwayri"
+  ],
+  "author": "Kwayri (https://kwayri.ai)",
+  "license": "MIT"
+}

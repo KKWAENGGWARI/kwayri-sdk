@@ -1,0 +1,93 @@
+{
+ "v": 1,
+ "ok": [
+  {
+   "owner": "aengkol-01-01",
+   "code": "bQShRsvB",
+   "path": "media/aengkol-01/kwayri-aengkol-01-01.75bd58b0.webp"
+  },
+  {
+   "owner": "aengkol-01-01",
+   "code": "bAT_xxR0",
+   "path": "media/aengkol-01/kwayri-aengkol-01-01.s.75e3d96f.webp"
+  },
+  {
+   "owner": "bongkkori-01-02",
+   "code": "AcWSpfZD",
+   "path": "media/bongkkori-01/kwayri-bongkkori-01-02.m.abf34bca.webp"
+  },
+  {
+   "owner": "neugeut-ruru-01",
+   "code": "g6l5HRub",
+   "path": "media/neugeut-ruru-01/kwayri-neugeut-ruru-01-cover.da3eee17.webp"
+  },
+  {
+   "owner": "aengkol-01-01",
+   "code": "aXGcHARykrZo",
+   "path": "media/aengkol-01/presets/kwayri-aengkol-01-01.p128.7fa7ecee.png"
+  },
+  {
+   "owner": "aengkol-01-01",
+   "code": "aXMcH49L6nVD",
+   "path": "media/aengkol-01/presets/kwayri-aengkol-01-01.p512.f49e942d.webp"
+  },
+  {
+   "owner": "aengkol-01-01",
+   "code": "aXF8HMG1h8kQ",
+   "path": "media/aengkol-01/presets/kwayri-aengkol-01-01.p96.ba60f991.png"
+  },
+  {
+   "owner": "aengkol-01",
+   "code": "fBhM_02p",
+   "path": "media/aengkol-01/kwayri-aengkol-01-stickers.0a1b2c3d.zip"
+  },
+  {
+   "owner": "bongkkori-01-02",
+   "code": "BW-lTdQXjqye-pv1O78L0M7r76z9PiQVGe5OtwNL3scgRes",
+   "path": "media/variants/c4a3e8f32e902b1bc4a3e8f32e902b1bc4a3e8f32e902b1bc4a3e8f32e902b1b.webp"
+  },
+  {
+   "owner": "sik_gi-9-100",
+   "code": "DA7Cx2Ea",
+   "path": "media/sik_gi-9/kwayri-sik_gi-9-100.00000000.webp"
+  }
+ ],
+ "bad": [
+  {
+   "owner": "aengkol-01-02",
+   "code": "bQShRsvB",
+   "path": null,
+   "why": "other owner"
+  },
+  {
+   "owner": "aengkol-01-01",
+   "code": "bQSARsvB",
+   "path": null,
+   "why": "tampered"
+  },
+  {
+   "owner": "aengkol-01-01",
+   "code": "media/aengkol",
+   "path": null,
+   "why": "not a code"
+  },
+  {
+   "owner": "aengkol-01-01",
+   "code": "",
+   "path": null,
+   "why": "empty"
+  },
+  {
+   "owner": "Aengkol-01-01",
+   "code": "bQShRsvB",
+   "path": null,
+   "why": "owner not ascii lower"
+  },
+  {
+   "owner": "aengkol-01-01",
+   "code": "bQShRsvBAAAA",
+   "path": null,
+   "why": "wrong length"
+  }
+ ]
+}

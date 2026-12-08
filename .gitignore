@@ -1,0 +1,32 @@
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+
+# Node / JS
+node_modules/
+dist/
+coverage/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/*/build/
+android/local.properties
+*.apk
+*.aab
+*.aar
+
+# Swift / Xcode
+.build/
+.swiftpm/
+Package.resolved
+ios/Example/build/
+ios/Example/DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Internal session logs
+docs/*.log
